@@ -1,0 +1,7 @@
+{
+    "expectations": [
+        {
+            "type": "primary_key_not_null"
+        }
+    ]
+}

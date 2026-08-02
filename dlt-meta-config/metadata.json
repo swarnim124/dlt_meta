@@ -1,0 +1,19 @@
+{
+    "base_path": "abfss://raw@sklacc.dfs.core.windows.net",
+
+    "tables": [
+        {
+            "source_name": "employee",
+            "bronze_table": "employee.bronze",
+            "load_type": "incremental",
+            "sequence_by": "updated_at",
+            "primary_key": ["employee_id"]
+        },
+        {
+            "source_name": "department",
+            "bronze_table": "department.bronze",
+            "load_type": "full",
+            "primary_key": ["department_id"]
+        }
+    ]
+}
